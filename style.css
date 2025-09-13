@@ -1,0 +1,101 @@
+:root {
+  --bg: #f5f7fa;
+  --card: #c0dfd9;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --text: #111827;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #9ba4a3;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+
+/* Header */
+.site-header {
+  background: #7acac1;
+  border-bottom: 3px solid #010303;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.site-header .container {
+  display: flex; justify-content: space-between; align-items: center;
+}
+
+.logo { font-size: 1.3rem; font-weight: bold; color: var(--accent); text-decoration: none; }
+
+.main-nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--muted);
+  padding: .5rem .75rem;
+  border-radius: var(--radius);
+}
+
+.main-nav a.active, .main-nav a:hover {
+  color: var(--accent);
+  background: rgba(37,99,235,0.1);
+}
+
+/* Hero */
+.hero {
+  padding: 3rem 0;
+  background: linear-gradient(180deg, #7acac1,#9ba4a3);
+  text-align: center;
+}
+
+.hero h1 { font-size: 2rem; margin-bottom: .5rem; }
+.hero p { color: var(--muted); margin-bottom: 1rem; }
+.btn {
+  display: inline-block;
+  padding: .6rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+/* Sections */
+.section-title { margin: 1rem 0; font-size: 1.4rem; }
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Contact form */
+.contact-form { display: grid; gap: 1rem; max-width: 600px; }
+.contact-form label { display: flex; flex-direction: column; font-weight: bold; }
+.contact-form input, .contact-form textarea {
+  margin-top: .5rem;
+  padding: .6rem;
+  border-radius: var(--radius);
+  border: 1px solid #d1d5db;
+}
+
+/* Footer */
+footer {
+  width: 100vw;   /* full viewport width */
+  margin-left: calc(-50vw + 50%); /* align with viewport edges */
+  background-color: #7acac1;
+  border-top: 3px solid #010303;
+  text-align: center;
+  padding: 10px 0;
+}
